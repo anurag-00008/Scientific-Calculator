@@ -1,0 +1,102 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #667eea, #1e1b4b);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Calculator Card */
+.calculator {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(15px);
+  padding: 25px;
+  border-radius: 20px;
+  width: 320px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+h2 {
+  text-align: center;
+  color: white;
+  margin-bottom: 15px;
+}
+
+/* Display */
+.display {
+  background: rgba(0, 0, 0, 0.5);
+  color: #22c55e;
+  font-size: 28px;
+  text-align: right;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  overflow-x: auto;
+}
+
+/* Buttons Grid */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+/* Buttons */
+button {
+  padding: 16px;
+  font-size: 18px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  transform: scale(1.07);
+  background: rgba(255, 255, 255, 0.35);
+}
+
+/* Operators */
+.operator {
+  background: linear-gradient(135deg, #8b5cf6, #6366f1);
+}
+
+.operator:hover {
+  background: linear-gradient(135deg, #7c3aed, #4f46e5);
+}
+
+/* Equal Button */
+.equal {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  grid-column: span 2;
+}
+
+.equal:hover {
+  background: linear-gradient(135deg, #16a34a, #15803d);
+}
+
+/* Zero Button */
+.zero {
+  grid-column: span 2;
+}
